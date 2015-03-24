@@ -7,9 +7,9 @@ As of today (25/03/2015) there is a Cr8it beta release available [here](https://
 ```
 $ sudo su
 $ cd ~
-$ wget https://github.com/uws-eresearch/owncloud/archive/OC-7-1.0-alpha.tar.gz
-$ tar -xvzf OC-7-1.0-alpha.tar.gz
-$ cp -r owncloud-OC-7-1.0-alpha/apps/crate_it /var/www/[owncloud_dir]/apps/
+$ wget https://github.com/uws-eresearch/owncloud/archive/OC-7-1.0-beta.tar.gz
+$ tar -xvzf OC-7-1.0-beta.tar.gz
+$ cp -r owncloud-OC-7-1.0-beta/apps/crate_it /var/www/[owncloud_dir]/apps/
 ```
 Now select Apps from the Files menu at top right corner of the ownCloud home page. You will see a list of apps available for you to use. Find and click on Cr8it. On the Cr8it page, click on enable button to enable the plugin.
 
