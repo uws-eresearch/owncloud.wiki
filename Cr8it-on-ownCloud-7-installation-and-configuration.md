@@ -3,7 +3,7 @@
 ### Dependencies
 Cr8it now depends on ownCloud 7. Follow the relevant installation instructions at [ownCloud documenation](https://doc.owncloud.org/) to install ownCloud 7.
 ### Cr8it installation
-As of today (24/03/2015) there is a Cr8it alpha release available [here](https://github.com/uws-eresearch/owncloud/releases/tag/OC-7-1.0-alpha). You may install that by downloading the release and copying it to the ownCloud apps folder.
+As of today (25/03/2015) there is a Cr8it beta release available [here](https://github.com/uws-eresearch/owncloud/releases/tag/OC-7-1.0-beta). You may install that by downloading the release and copying it to the ownCloud apps folder.
 ```
 $ sudo su
 $ cd ~
