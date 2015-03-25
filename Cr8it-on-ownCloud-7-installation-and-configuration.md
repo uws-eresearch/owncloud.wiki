@@ -15,5 +15,6 @@ Now select Apps from the Files menu at top right corner of the ownCloud home pag
 
 ### Cr8it configuration
 The Cr8it App configuration file is located on the Owncloud server here: /var/www/[owncloud_dir]/data/cr8it_config.json.
+
 A sample configuration file is available [here](https://github.com/uws-eresearch/owncloud/blob/oc7/apps/crate_it/sample_cr8it_config.json). As you may have already noticed, `"search-provider"` configuration items has been added. It allows user to choose a preferred search provider. In the sample file, there are 2 search providers(`mint` and `fml`) specified and more providers can be added if required.
 `"publish endpoints"` item is no longer used. It's left for backward reference. 
